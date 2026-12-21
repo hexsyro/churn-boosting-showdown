@@ -35,6 +35,25 @@ This project uses the Telco customer churn dataset (7,043 customers; contract ty
 
 ---
 
+## 🤗 Pretrained Model
+ 
+XGBoost, LightGBM and CatBoost churn models. Available on Hugging Face: [hexsyro/churn-boosting-model](https://huggingface.co/hexsyro/churn-boosting-model)
+ 
+```bash
+pip install huggingface_hub
+```
+ 
+```python
+from huggingface_hub import snapshot_download
+ 
+model_dir = snapshot_download("hexsyro/churn-boosting-model")
+print(model_dir)
+```
+ 
+> CatBoost had the highest test ROC-AUC (0.8477), essentially tied with XGBoost (0.8474).
+ 
+See the model card for inputs and usage. Only load `.joblib` files you trust.
+
 ## 📁 Repository Structure
 
 ```
